@@ -8,7 +8,7 @@
       data-filter="name"
       class="episode-input" />
     <label for="season" class="episode-filter-label">Season</label>
-    <select name="season" data-filter="season">
+    <select name="season" data-filter="season" class="episode-filter-select">
       <option value="1">Season 1</option>
       <option value="2">Season 2</option>
       <option value="3">Season 3</option>
@@ -16,7 +16,9 @@
       <option value="5">Season 5</option>
     </select>
   </form>
-  <div id="episode-wrapper"></div>
+  <div id="episode-wrapper">
+    <ul class="episode-list"></ul>
+  </div>
   <div class="button-container">
     <button id="load-more-episodes">Load more</button>
   </div>
